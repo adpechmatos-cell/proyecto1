@@ -1,0 +1,60 @@
+body {
+  font-family: "Courier New", monospace;
+  background: #0F3A99;
+  color: purple;
+  text-align: center;
+}
+
+/* Párrafos */
+p {
+  color: purple;
+  font: oblique bold 120% cursive;
+}
+
+/* Títulos */
+h1 {
+  color: purple;
+  border: 2px solid purple;
+  padding: 10px;
+  box-shadow: 0 0 4px 2px #F7268B, 0 0 8px 2px #FF1493;
+}
+
+h2 {
+  color: purple;
+  padding: 10px;
+}
+
+h3, h4, h5 {
+  color: red;
+  padding: 10px;
+}
+
+/* Botones */
+button {
+  border: none;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 5px;
+  background-color: #CD5C5C;
+  box-shadow: 0 0 7px 4px #FF1493;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+/* Links */
+a {
+  color: green;
+}
+
+/* Clase (IMPORTANTE el punto .) */
+.more_about_cartoon {
+  color: purple;
+  font-size: 18px;
+}
+
+/* Imágenes */
+img {
+  border: 4px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 0 7px 4px #FF1493;
+}
